@@ -18,7 +18,7 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(S));storageOK=true;}
 function toast(msg){const t=$('#toast');t.textContent=msg;t.hidden=false;clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.hidden=true,4500);}
 function progress(u){return S.units[u.id]||{read:false,passedAt:null,best:0};}
 const passedCount=()=>D.units.filter(u=>progress(u).passedAt).length;
-function unlocked(u){return u.number===1||!!progress(D.units[u.number-2]).passedAt;}
+function unlocked(u){return true;} // Las misiones son accesibles; la superación se registra por separado.
 function nextUnit(){return D.units.find(u=>!progress(u).passedAt)||D.units.at(-1);}
 const latest=()=>E.latestByQuestion(S.attempts);
 function pendingErrors(){return Object.values(latest()).filter(a=>!a.correct||a.hinted).map(a=>a.questionId);}
@@ -56,7 +56,7 @@ function homeView(){
 function routeView(){
  return `<section class="access-hub" aria-label="Ruta general"><a class="hub-link hub-primary" href="./curso.html"><span class="hub-emoji" aria-hidden="true">🗺️</span><span><strong>Ruta de los 19 temas</strong><small>Misiones, estudio y evaluaciones de cada tema.</small></span><span aria-hidden="true">›</span></a><a class="hub-link" href="./estudio.html?tema=1"><span class="hub-emoji" aria-hidden="true">📖</span><span><strong>Espacio de estudio</strong><small>Temario, resúmenes, esquemas y conceptos.</small></span><span aria-hidden="true">›</span></a></section><div class="route-head"><div class="eyebrow accent mb16">RUTA DEL TEMA 1</div><h1>Aprende paso a paso.</h1><p class="muted small mt16">Tema 1 \u00b7 primera vuelta a los arts. 1\u201333.<br>Lee, practica y supera cada misi\u00f3n. La biblioteca permanece abierta.</p></div><div class="route mt16">${D.units.map(u=>{
  const p=progress(u),open=unlocked(u),r=E.retained(u,S.attempts),status=p.passedAt?'done':open?'current':'locked';
- return `<div class="route-item ${status}"><div class="node">${p.passedAt?icon('check'):open?u.number:icon('lock')}</div><button class="route-text" data-action="unit" data-id="${u.id}"><small>MISI\u00d3N ${String(u.number).padStart(2,'0')} \u00b7 ARTS. ${u.articles[0]}\u2013${u.articles.at(-1)}</small><strong>${esc(u.title)}</strong><span class="mini">${p.passedAt?(r.retained?'Retenci\u00f3n reforzada':'Superada \u00b7 toca consolidar'):open?(p.read?'Lista para practicar':'Empieza por el resumen'):'Consulta libre \u00b7 pr\u00e1ctica por desbloquear'}</span></button></div>`;
+ return `<div class="route-item ${status}"><div class="node">${p.passedAt?icon('check'):open?u.number:icon('lock')}</div><button class="route-text" data-action="unit" data-id="${u.id}"><small>MISI\u00d3N ${String(u.number).padStart(2,'0')} \u00b7 ARTS. ${u.articles[0]}\u2013${u.articles.at(-1)}</small><strong>${esc(u.title)}</strong><span class="mini">${p.passedAt?(r.retained?'Retenci\u00f3n reforzada':'Superada \u00b7 toca consolidar'):open?(p.read?'Lista para practicar':'Empieza por el resumen'):'Pr\u00e1ctica disponible'}</span></button></div>`;
  }).join('')}</div><section class="capstone mt16"><div class="flex"><div class="round-icon">${icon('trophy')}</div><div><h2>Fase final del tramo</h2><p class="small muted">20 preguntas \u00b7 2 por misi\u00f3n \u00b7 sin pistas</p></div></div><p class="small muted mt16">${passedCount()===10?'Ya puedes comprobar lo aprendido.':'Se activa al superar las 10 misiones ('+passedCount()+'/10).'}</p>${btn('Ver la evaluaci\u00f3n','nav','data-kind="exam"','full soft mt16','arrow')}</section>
  <div class="card mt16"><div class="flex">${icon('lock')}<div><h3>Gran repaso de los 19 temas</h3><p class="small muted mt8">Bloque global a\u00fan no disponible. Superar este piloto no completa el tema 1 ni desbloquea el examen de todo el programa.</p></div></div>${btn('Ver los 19 temas','nav','data-kind="topics"','secondary full mt16')}</div>`;
 }
@@ -106,7 +106,7 @@ function startSession(ids,mode,unitId){
  if(!ids.length){toast('Todav\u00eda no hay preguntas para esta selecci\u00f3n.');return;}
  const now=Date.now();S.active={id:'s-'+now+'-'+Math.random().toString(36).slice(2,8),mode,unitId,ids:[...ids],index:0,startedAt:now,deadline:mode==='exam'&&S.settings.examMinutes?now+S.settings.examMinutes*60000:null,drafts:{},orders:{},hints:{},responses:[]};save();go('quiz');
 }
-function mission(uid){const u=uMap[uid];if(!unlocked(u)){toast('Supera primero la misi\u00f3n anterior. La lectura est\u00e1 disponible.');go('unit',{id:uid});return;}if(!progress(u).read){toast('Empieza por leer y marcar el resumen.');go('unit',{id:uid});return;}createSession(E.shuffle(u.question_ids),'mission',uid);}
+function mission(uid){const u=uMap[uid];if(!unlocked(u)){toast('Supera primero la misi\u00f3n anterior. La lectura est\u00e1 disponible.');go('unit',{id:uid});return;}createSession(E.shuffle(u.question_ids),'mission',uid);}
 function pickPractice(filter='smart',explicit=null){
  let candidates=explicit?explicit.map(id=>qMap[id]).filter(Boolean):D.questions.filter(q=>unlocked(unitOf(q)));
  if(filter==='errors')candidates=candidates.filter(q=>pendingErrors().includes(q.id));
