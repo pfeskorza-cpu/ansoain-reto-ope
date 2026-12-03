@@ -1,7 +1,7 @@
 {
-  "version": "t02-intro-20261203.1",
+  "version": "t02-extended-20261203.2",
   "title": "Tema 2 · Ley 40/2015",
-  "scope": "Unidad introductoria parcial: artículos 1 a 6. No equivale al tema 2 completo ni a un examen oficial.",
+  "scope": "Cobertura parcial: artículos 1 a 14. Resto de Ley 40/2015 pendiente.",
   "source": "TEMA 2- Ley 40 2015.pdf",
   "sections": [
     {
@@ -27,6 +27,30 @@
       "summary": "Los órganos administrativos son unidades con funciones de efectos jurídicos frente a terceros o actuación preceptiva. Su creación requiere integración, competencias y créditos; no deben duplicarse órganos. Incumplir instrucciones no invalida por sí solo los actos.",
       "articles": "5–6",
       "pages": "17"
+    },
+    {
+      "title": "Órganos consultivos",
+      "summary": "La Administración consultiva puede organizarse mediante órganos específicos con autonomía orgánica y funcional o servicios de asistencia jurídica de la Administración activa. En este segundo caso se exigen garantías de independencia respecto de los órganos autores de los actos consultados y actuación colegiada.",
+      "articles": "7",
+      "pages": "17"
+    },
+    {
+      "title": "Competencia y delegación",
+      "summary": "La competencia es irrenunciable. Delegación, encomienda, delegación de firma y suplencia no alteran su titularidad. La delegación transfiere el ejercicio, debe publicarse, puede revocarse y la resolución se entiende dictada por el delegante. Existen materias indelegables, como dictar disposiciones generales o resolver recursos contra actos del propio órgano.",
+      "articles": "8–9",
+      "pages": "18–19"
+    },
+    {
+      "title": "Avocación y encomienda de gestión",
+      "summary": "La avocación permite a un órgano superior asumir un asunto en circunstancias justificadas mediante acuerdo motivado; si la delegación se hizo a un órgano no dependiente, solo avoca el delegante. La encomienda afecta a actividades materiales o técnicas, no a la titularidad de la competencia ni a las decisiones jurídicas. Debe formalizarse y publicarse conforme al artículo 11.",
+      "articles": "10–11",
+      "pages": "19–20"
+    },
+    {
+      "title": "Firma, suplencia y conflictos de competencia",
+      "summary": "La delegación de firma no altera la competencia ni exige publicación; debe indicarse la autoridad de procedencia. La suplencia cubre vacante, ausencia, enfermedad, abstención o recusación, sin alterar la competencia. El órgano que se considera incompetente remite actuaciones y notifica a los interesados. Los conflictos de atribuciones se plantean entre órganos de una misma Administración sin relación jerárquica y antes de terminar el procedimiento.",
+      "articles": "12–14",
+      "pages": "20"
     }
   ],
   "questions": [
@@ -184,6 +208,279 @@
       "explanation": "El incumplimiento no afecta por sí solo a la validez, aunque puede haber responsabilidad disciplinaria.",
       "article": 6,
       "page": 17
+    },
+    {
+      "id": "t02-q13",
+      "stem": "¿Cómo puede organizarse la Administración consultiva?",
+      "options": [
+        "Solo mediante órganos dependientes de la Administración activa",
+        "Mediante órganos autónomos o servicios de asistencia jurídica con garantías",
+        "Exclusivamente mediante entidades privadas"
+      ],
+      "answer": 1,
+      "explanation": "El artículo 7 prevé órganos específicos autónomos o servicios de asistencia jurídica con garantías de independencia.",
+      "article": 7,
+      "page": 17
+    },
+    {
+      "id": "t02-q14",
+      "stem": "Si la consulta la realizan servicios de asistencia jurídica, ¿pueden recibir instrucciones del órgano autor del acto consultado?",
+      "options": [
+        "Sí, siempre",
+        "No, deben actuar sin esas instrucciones y colegiadamente",
+        "Sí, si se trata de una orden verbal"
+      ],
+      "answer": 1,
+      "explanation": "El art. 7 prohíbe esa dependencia o instrucciones en este supuesto.",
+      "article": 7,
+      "page": 17
+    },
+    {
+      "id": "t02-q15",
+      "stem": "¿Cuál es la regla general sobre la competencia administrativa?",
+      "options": [
+        "Es irrenunciable",
+        "Es libremente renunciable",
+        "Solo existe si se delega"
+      ],
+      "answer": 0,
+      "explanation": "El art. 8.1 declara irrenunciable la competencia.",
+      "article": 8,
+      "page": 18
+    },
+    {
+      "id": "t02-q16",
+      "stem": "¿Qué mecanismo puede desconcentrar titularidad y ejercicio en órganos jerárquicamente dependientes?",
+      "options": [
+        "Desconcentración",
+        "Delegación de firma",
+        "Suplencia"
+      ],
+      "answer": 0,
+      "explanation": "El art. 8.2 regula la desconcentración en los términos de las normas atributivas.",
+      "article": 8,
+      "page": 18
+    },
+    {
+      "id": "t02-q17",
+      "stem": "Una delegación de competencias, ¿qué transfiere?",
+      "options": [
+        "La titularidad definitiva",
+        "El ejercicio, sin cambiar la titularidad",
+        "La condición de Administración Pública"
+      ],
+      "answer": 1,
+      "explanation": "Arts. 8.1 y 9: se delega el ejercicio, no la titularidad.",
+      "article": 9,
+      "page": 18
+    },
+    {
+      "id": "t02-q18",
+      "stem": "¿Cuál de estas materias no puede delegarse conforme al art. 9.2?",
+      "options": [
+        "La adopción de disposiciones de carácter general",
+        "La organización de turnos de una oficina",
+        "La gestión de una agenda de reuniones"
+      ],
+      "answer": 0,
+      "explanation": "El art. 9.2.b excluye la adopción de disposiciones generales.",
+      "article": 9,
+      "page": 18
+    },
+    {
+      "id": "t02-q19",
+      "stem": "¿Dónde debe publicarse la delegación de competencias y su revocación?",
+      "options": [
+        "En el boletín oficial correspondiente",
+        "Solo en un correo interno",
+        "Nunca requieren publicación"
+      ],
+      "answer": 0,
+      "explanation": "El art. 9.3 exige publicación en el boletín oficial según Administración y ámbito territorial.",
+      "article": 9,
+      "page": 18
+    },
+    {
+      "id": "t02-q20",
+      "stem": "¿A qué órgano se atribuye jurídicamente una resolución dictada por delegación?",
+      "options": [
+        "Al órgano delegante",
+        "Siempre al órgano delegado",
+        "Al órgano judicial"
+      ],
+      "answer": 0,
+      "explanation": "El art. 9.4 considera dictadas por el órgano delegante las resoluciones por delegación.",
+      "article": 9,
+      "page": 18
+    },
+    {
+      "id": "t02-q21",
+      "stem": "¿Puede revocarse una delegación de competencias?",
+      "options": [
+        "Sí, en cualquier momento por el órgano que la confirió",
+        "Nunca",
+        "Solo por sentencia judicial"
+      ],
+      "answer": 0,
+      "explanation": "El art. 9.6 prevé la revocación en cualquier momento por el delegante.",
+      "article": 9,
+      "page": 19
+    },
+    {
+      "id": "t02-q22",
+      "stem": "¿Qué requisito formal exige la avocación?",
+      "options": [
+        "Acuerdo motivado y notificación a interesados cuando los haya",
+        "Una comunicación verbal sin motivación",
+        "Publicación de una ley orgánica"
+      ],
+      "answer": 0,
+      "explanation": "El art. 10.2 exige acuerdo motivado y notificación previa o simultánea a la resolución final.",
+      "article": 10,
+      "page": 19
+    },
+    {
+      "id": "t02-q23",
+      "stem": "Si la competencia fue delegada en un órgano no dependiente jerárquicamente, ¿quién puede avocar?",
+      "options": [
+        "Únicamente el órgano delegante",
+        "Cualquier órgano superior de otra Administración",
+        "El interesado"
+      ],
+      "answer": 0,
+      "explanation": "El art. 10.1 reserva en este supuesto la avocación al delegante.",
+      "article": 10,
+      "page": 19
+    },
+    {
+      "id": "t02-q24",
+      "stem": "¿Cabe recurso autónomo contra el acuerdo de avocación?",
+      "options": [
+        "No, sin perjuicio de impugnarlo al recurrir la resolución",
+        "Sí, siempre con efecto suspensivo",
+        "Sí, ante el órgano consultivo"
+      ],
+      "answer": 0,
+      "explanation": "El art. 10.2 excluye recurso contra el acuerdo, pero permite impugnarlo con la resolución final.",
+      "article": 10,
+      "page": 19
+    },
+    {
+      "id": "t02-q25",
+      "stem": "¿Qué tipo de actividades pueden encomendarse conforme al art. 11?",
+      "options": [
+        "Actividades materiales o técnicas",
+        "Dictar toda resolución jurídica del encomendante",
+        "Prestaciones propias de contratos sin acudir a contratación"
+      ],
+      "answer": 0,
+      "explanation": "La encomienda versa sobre actividades materiales o técnicas y no sustituye los contratos públicos.",
+      "article": 11,
+      "page": 19
+    },
+    {
+      "id": "t02-q26",
+      "stem": "¿Quién conserva la responsabilidad de dictar los actos jurídicos de soporte en una encomienda?",
+      "options": [
+        "El órgano o entidad encomendante",
+        "Siempre la entidad encomendada",
+        "La persona interesada"
+      ],
+      "answer": 0,
+      "explanation": "El art. 11.2 mantiene en el encomendante los actos y resoluciones jurídicos.",
+      "article": 11,
+      "page": 19
+    },
+    {
+      "id": "t02-q27",
+      "stem": "Una encomienda entre Administraciones distintas se formaliza generalmente mediante…",
+      "options": [
+        "Convenio publicado",
+        "Una llamada telefónica",
+        "Un acuerdo privado no publicado"
+      ],
+      "answer": 0,
+      "explanation": "El art. 11.3.b exige convenio publicado, con la excepción específica que recoge la ley.",
+      "article": 11,
+      "page": 19
+    },
+    {
+      "id": "t02-q28",
+      "stem": "¿Es necesaria la publicación de la delegación de firma para su validez?",
+      "options": [
+        "No",
+        "Sí, siempre en el BOE",
+        "Solo si firma un secretario"
+      ],
+      "answer": 0,
+      "explanation": "El art. 12.2 no exige publicación y mantiene la competencia del delegante.",
+      "article": 12,
+      "page": 20
+    },
+    {
+      "id": "t02-q29",
+      "stem": "En un acto firmado por delegación de firma, ¿qué debe constar?",
+      "options": [
+        "La circunstancia y la autoridad de procedencia",
+        "Únicamente la firma del interesado",
+        "Solo el nombre del archivo"
+      ],
+      "answer": 0,
+      "explanation": "El art. 12.3 exige hacer constar la delegación de firma y la autoridad de procedencia.",
+      "article": 12,
+      "page": 20
+    },
+    {
+      "id": "t02-q30",
+      "stem": "¿En qué situación cabe suplencia de un titular de órgano?",
+      "options": [
+        "Vacante, ausencia, enfermedad, abstención o recusación",
+        "Solo vacaciones y jubilación definitiva",
+        "Únicamente por delegación de competencias"
+      ],
+      "answer": 0,
+      "explanation": "El art. 13.1 enumera los supuestos de suplencia temporal.",
+      "article": 13,
+      "page": 20
+    },
+    {
+      "id": "t02-q31",
+      "stem": "¿La suplencia altera la competencia del órgano?",
+      "options": [
+        "No",
+        "Sí, la transfiere para siempre",
+        "Solo si se publica"
+      ],
+      "answer": 0,
+      "explanation": "El art. 13.2 declara que no altera la competencia ni necesita publicación.",
+      "article": 13,
+      "page": 20
+    },
+    {
+      "id": "t02-q32",
+      "stem": "Si un órgano se considera incompetente para resolver, ¿qué debe hacer?",
+      "options": [
+        "Remitir directamente las actuaciones al que considere competente y notificarlo",
+        "Archivar sin más",
+        "Solicitar al interesado que reinicie siempre"
+      ],
+      "answer": 0,
+      "explanation": "El art. 14.1 ordena remisión directa y notificación.",
+      "article": 14,
+      "page": 20
+    },
+    {
+      "id": "t02-q33",
+      "stem": "¿Entre qué órganos pueden surgir conflictos de atribuciones según el art. 14.3?",
+      "options": [
+        "De una misma Administración, sin relación jerárquica, antes de terminar el procedimiento",
+        "De cualquier Administración, incluso tras finalizar el procedimiento",
+        "Solo entre órganos jerárquicamente dependientes"
+      ],
+      "answer": 0,
+      "explanation": "El art. 14.3 exige misma Administración, ausencia de relación jerárquica y procedimiento no terminado.",
+      "article": 14,
+      "page": 20
     }
   ],
   "review": "Material didáctico elaborado a partir de la copia aportada; pendiente de revisión humana independiente."

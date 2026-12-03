@@ -1,0 +1,394 @@
+{
+  "title": "Tema 3 · Ley 7/1985, bases del régimen local",
+  "scope": "Unidad inicial de artículos seleccionados: no cubre todo el tema 3 de la convocatoria.",
+  "source": "TEMA 3 - Ley 7 1985.pdf",
+  "units": [
+    {
+      "title": "Municipio y entidades locales",
+      "articles": "Artículos 1, 3 y 11",
+      "summary": "El municipio es entidad local básica con personalidad jurídica y plena capacidad. Sus elementos son territorio, población y organización. Municipio, provincia e isla son entidades locales territoriales.",
+      "key": "Distingue entidades territoriales de otras entidades locales."
+    },
+    {
+      "title": "Territorio y población",
+      "articles": "Artículos 12 y 15–18",
+      "summary": "El término municipal es el territorio donde el ayuntamiento ejerce sus competencias. La población está constituida por las personas inscritas en el padrón municipal; el empadronamiento acredita residencia y domicilio habitual.",
+      "key": "No confundas padrón, población y condición de vecino."
+    },
+    {
+      "title": "Gobierno municipal",
+      "articles": "Artículos 19–20",
+      "summary": "El gobierno y la administración municipal corresponden al ayuntamiento, integrado por alcalde y concejales, salvo concejo abierto. Alcalde, tenientes de alcalde y pleno existen en todos los ayuntamientos.",
+      "key": "La junta de gobierno local no existe obligatoriamente en todos los municipios."
+    },
+    {
+      "title": "Alcalde y Pleno",
+      "articles": "Artículos 21–22",
+      "summary": "El alcalde dirige el gobierno y administración municipal, representa al ayuntamiento y dicta bandos. El pleno, integrado por todos los concejales y presidido por el alcalde, controla y fiscaliza los órganos de gobierno.",
+      "key": "Diferencia funciones ejecutivas del alcalde y atribuciones plenarias."
+    },
+    {
+      "title": "Competencias y servicios",
+      "articles": "Artículos 25–26",
+      "summary": "Las competencias propias se ejercen en los términos de la legislación estatal y autonómica. Los servicios mínimos obligatorios dependen de la población: todos los municipios deben prestar los básicos; se añaden otros a partir de determinados umbrales.",
+      "key": "Competencia propia no equivale automáticamente a servicio mínimo obligatorio."
+    }
+  ],
+  "questions": [
+    {
+      "id": "t03-cur-001",
+      "type": "single",
+      "prompt": "¿Cuáles son los tres elementos del municipio?",
+      "options": [
+        "Territorio, población y organización",
+        "Alcalde, concejales y diputación",
+        "Provincia, comarca y mancomunidad"
+      ],
+      "answer": 0,
+      "article": "11",
+      "explanation": "El artículo 11.2 enumera territorio, población y organización.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-002",
+      "type": "single",
+      "prompt": "¿Cuál de las siguientes es una entidad local territorial según el artículo 3.1?",
+      "options": [
+        "La mancomunidad",
+        "La provincia",
+        "El consorcio"
+      ],
+      "answer": 1,
+      "article": "3",
+      "explanation": "El artículo 3.1 incluye municipio, provincia e isla en los archipiélagos balear y canario.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-003",
+      "type": "single",
+      "prompt": "¿Qué caracteriza al municipio según el artículo 11.1?",
+      "options": [
+        "Es una unidad sin personalidad jurídica",
+        "Es la entidad local básica con personalidad jurídica y plena capacidad",
+        "Es un órgano dependiente de la provincia"
+      ],
+      "answer": 1,
+      "article": "11",
+      "explanation": "El municipio tiene personalidad jurídica y plena capacidad para sus fines.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-004",
+      "type": "single",
+      "prompt": "¿Dónde ejerce el ayuntamiento sus competencias según el artículo 12?",
+      "options": [
+        "En el término municipal",
+        "En toda la provincia",
+        "En el territorio de la comunidad autónoma"
+      ],
+      "answer": 0,
+      "article": "12",
+      "explanation": "El término municipal es el territorio donde el ayuntamiento ejerce sus competencias.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-005",
+      "type": "single",
+      "prompt": "¿A cuántas provincias puede pertenecer un municipio según el artículo 12?",
+      "options": [
+        "A dos como máximo",
+        "A una sola",
+        "A tantas como decida el pleno"
+      ],
+      "answer": 1,
+      "article": "12",
+      "explanation": "Cada municipio pertenecerá a una sola provincia.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-006",
+      "type": "single",
+      "prompt": "¿Qué órgano está integrado por el alcalde y los concejales?",
+      "options": [
+        "El ayuntamiento",
+        "La diputación",
+        "El consorcio"
+      ],
+      "answer": 0,
+      "article": "19",
+      "explanation": "El artículo 19 establece que el ayuntamiento está integrado por alcalde y concejales.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-007",
+      "type": "single",
+      "prompt": "¿Cuál de estos órganos existe en todos los ayuntamientos?",
+      "options": [
+        "Junta de Gobierno Local",
+        "Pleno",
+        "Consejo sectorial"
+      ],
+      "answer": 1,
+      "article": "20",
+      "explanation": "El pleno, el alcalde y los tenientes de alcalde existen en todos los ayuntamientos.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-008",
+      "type": "single",
+      "prompt": "¿En qué municipios es obligatoria la Junta de Gobierno Local por razón de población?",
+      "options": [
+        "En todos",
+        "En los de más de 5.000 habitantes",
+        "Solo en los de más de 20.000 habitantes"
+      ],
+      "answer": 1,
+      "article": "20",
+      "explanation": "Existe en municipios de más de 5.000 habitantes; en los menores, cuando lo prevea su reglamento orgánico o lo acuerde el pleno.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-009",
+      "type": "single",
+      "prompt": "¿Quién representa al ayuntamiento?",
+      "options": [
+        "El alcalde",
+        "El secretario municipal en todo caso",
+        "El pleno como órgano unipersonal"
+      ],
+      "answer": 0,
+      "article": "21",
+      "explanation": "El artículo 21.1.b atribuye al alcalde la representación del ayuntamiento.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-010",
+      "type": "single",
+      "prompt": "¿A qué órgano corresponde dictar bandos?",
+      "options": [
+        "Al pleno",
+        "Al alcalde",
+        "A la Junta de Gobierno Local exclusivamente"
+      ],
+      "answer": 1,
+      "article": "21",
+      "explanation": "El artículo 21.1.e atribuye al alcalde dictar bandos.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-011",
+      "type": "single",
+      "prompt": "¿Quién integra el Pleno municipal?",
+      "options": [
+        "Solo los concejales delegados",
+        "Todos los concejales",
+        "El alcalde y funcionarios de habilitación nacional"
+      ],
+      "answer": 1,
+      "article": "22",
+      "explanation": "El artículo 22.1 establece que el pleno está integrado por todos los concejales.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-012",
+      "type": "single",
+      "prompt": "¿Quién preside el Pleno municipal como regla general?",
+      "options": [
+        "El alcalde",
+        "El concejal de mayor edad",
+        "El secretario"
+      ],
+      "answer": 0,
+      "article": "22",
+      "explanation": "El artículo 22.1 dispone que el pleno es presidido por el alcalde.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-013",
+      "type": "single",
+      "prompt": "¿Qué órgano ejerce el control y fiscalización de los órganos de gobierno?",
+      "options": [
+        "El pleno",
+        "El alcalde en exclusiva",
+        "El padrón municipal"
+      ],
+      "answer": 0,
+      "article": "22",
+      "explanation": "Es una atribución del pleno recogida en el artículo 22.2.a.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-014",
+      "type": "single",
+      "prompt": "¿Cuál es un servicio mínimo obligatorio en todos los municipios?",
+      "options": [
+        "Biblioteca pública",
+        "Alumbrado público",
+        "Transporte colectivo urbano"
+      ],
+      "answer": 1,
+      "article": "26",
+      "explanation": "El alumbrado público figura en el artículo 26.1.a para todos los municipios.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-015",
+      "type": "single",
+      "prompt": "¿Desde qué umbral poblacional se exige biblioteca pública como servicio mínimo?",
+      "options": [
+        "Más de 5.000 habitantes",
+        "Más de 1.000 habitantes",
+        "Todos los municipios"
+      ],
+      "answer": 0,
+      "article": "26",
+      "explanation": "El artículo 26.1.b exige biblioteca pública en municipios de población superior a 5.000 habitantes.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-016",
+      "type": "single",
+      "prompt": "¿Desde qué umbral poblacional se exige protección civil como servicio mínimo?",
+      "options": [
+        "Más de 5.000",
+        "Más de 20.000",
+        "Más de 50.000"
+      ],
+      "answer": 1,
+      "article": "26",
+      "explanation": "El artículo 26.1.c sitúa protección civil entre los servicios de municipios de más de 20.000 habitantes.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-017",
+      "type": "single",
+      "prompt": "¿Qué materia aparece como competencia propia municipal en el artículo 25.2?",
+      "options": [
+        "Urbanismo",
+        "Defensa nacional",
+        "Política monetaria"
+      ],
+      "answer": 0,
+      "article": "25",
+      "explanation": "El artículo 25.2.a incluye el urbanismo.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-018",
+      "type": "single",
+      "prompt": "¿Qué relación existe entre competencias propias y servicios mínimos?",
+      "options": [
+        "Son conceptos equivalentes",
+        "Las competencias propias son ámbitos de actuación y los servicios mínimos son prestaciones obligatorias según población",
+        "Los servicios mínimos solo pueden ser prestados por diputaciones"
+      ],
+      "answer": 1,
+      "article": "25–26",
+      "explanation": "Los artículos 25 y 26 regulan aspectos diferentes: materias competenciales y servicios mínimos.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-019",
+      "type": "tf",
+      "prompt": "El alcalde, los tenientes de alcalde y el pleno existen en todos los ayuntamientos.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "answer": 0,
+      "article": "20",
+      "explanation": "Así lo establece el artículo 20.1.a.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-020",
+      "type": "tf",
+      "prompt": "La Junta de Gobierno Local es obligatoria en cualquier municipio, con independencia de su población.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "answer": 1,
+      "article": "20",
+      "explanation": "No: la regla general de obligatoriedad es población superior a 5.000 habitantes, con las otras posibilidades previstas en el artículo 20.1.b.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-021",
+      "type": "tf",
+      "prompt": "Cada municipio puede pertenecer simultáneamente a dos provincias.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "answer": 1,
+      "article": "12",
+      "explanation": "El artículo 12.2 establece pertenencia a una sola provincia.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-022",
+      "type": "tf",
+      "prompt": "El Pleno tiene atribuida la función de control y fiscalización de los órganos de gobierno.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "answer": 0,
+      "article": "22",
+      "explanation": "Es la atribución del artículo 22.2.a.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-023",
+      "type": "tf",
+      "prompt": "La biblioteca pública es un servicio mínimo exigible en todos los municipios.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "answer": 1,
+      "article": "26",
+      "explanation": "El artículo 26.1.b establece el umbral superior a 5.000 habitantes.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    },
+    {
+      "id": "t03-cur-024",
+      "type": "tf",
+      "prompt": "El municipio tiene personalidad jurídica y plena capacidad para el cumplimiento de sus fines.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "answer": 0,
+      "article": "11",
+      "explanation": "Es el tenor del artículo 11.1.",
+      "source": "TEMA 3 - Ley 7 1985.pdf",
+      "status": "revisión editorial pendiente"
+    }
+  ],
+  "review": "Comprobación de contenido frente al PDF aportado; pendiente de revisión jurídica externa y vigencia."
+}
