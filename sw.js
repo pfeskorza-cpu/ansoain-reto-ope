@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='ansoain-audit-ui-20261203-1';
+const CACHE='ansoain-refuerzo-1-19-20261203-2';
 const CORE=["./", "./index.html", "./curso.html", "./redesign.css", "./redesign-course.css", "./estudio.html", "./curso.js", "./curso.css", "./curso-mobile.css", "./data/curso19.js", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./tema1_estudio_completo.html", "./tema2_estudio_guiado.html", "./tema3_estudio_guiado.html", "./tema4_estudio_guiado.html", "./tema5_estudio_guiado.html", "./tema6_estudio_guiado.html", "./tema7_estudio_guiado.html", "./tema8_estudio_guiado.html", "./tema9_estudio_guiado.html", "./tema10_estudio_guiado.html", "./tema11_estudio_guiado.html", "./tema12_estudio_guiado.html", "./tema13_estudio_guiado.html", "./tema14_estudio_guiado.html", "./tema15_estudio_guiado.html", "./tema16_estudio_guiado.html", "./tema17_estudio_guiado.html", "./tema18_estudio_guiado.html", "./tema19_estudio_guiado.html"];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(CORE);await self.skipWaiting()})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('ansoain-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})()));

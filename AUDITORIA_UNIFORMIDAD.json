@@ -1,0 +1,309 @@
+[
+  {
+    "tema": 1,
+    "materia": "Procedimiento administrativo",
+    "palabras_visibles_aprox": 45891,
+    "tablas_html": 8,
+    "secciones_h2": [
+      "Cómo estudiar esta guía",
+      "Mapas conceptuales del tema 1",
+      "Tablas comparativas para el examen",
+      "Sujetos y representación",
+      "Identificación y firma",
+      "Derechos y administración electrónica",
+      "Resolución y plazos máximos",
+      "Silencio administrativo",
+      "Documentos y cómputo",
+      "Actos, eficacia y notificación",
+      "Invalidez y conservación",
+      "Iniciación y ordenación",
+      "Instrucción",
+      "Terminación y ejecución",
+      "Revisión, recursos y normas",
+      "Repaso y comprobación"
+    ],
+    "prioridad_de_profundizacion": "alta",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 2,
+    "materia": "Régimen jurídico del sector público",
+    "palabras_visibles_aprox": 4075,
+    "tablas_html": 5,
+    "secciones_h2": [
+      "Cómo estudiar este material",
+      "Desarrollo por artículos",
+      "Mapas conceptuales",
+      "Tablas comparativas",
+      "Lo que debes dominar para el examen"
+    ],
+    "prioridad_de_profundizacion": "alta",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 3,
+    "materia": "Bases del régimen local",
+    "palabras_visibles_aprox": 7259,
+    "tablas_html": 5,
+    "secciones_h2": [
+      "Cómo estudiar",
+      "Desarrollo artículo por artículo",
+      "Mapas conceptuales",
+      "Tablas comparativas",
+      "Lo que debes dominar para el examen"
+    ],
+    "prioridad_de_profundizacion": "media",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 4,
+    "materia": "Administración local de Navarra",
+    "palabras_visibles_aprox": 50652,
+    "tablas_html": 6,
+    "secciones_h2": [
+      "Desarrollo guiado por bloques",
+      "Mapas conceptuales",
+      "Tablas comparativas para el examen",
+      "Texto de la Ley Foral aportada",
+      "Comprueba lo aprendido"
+    ],
+    "prioridad_de_profundizacion": "alta",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 5,
+    "materia": "Haciendas locales de Navarra",
+    "palabras_visibles_aprox": 25109,
+    "tablas_html": 5,
+    "secciones_h2": [
+      "Desarrollo guiado por epígrafes",
+      "Mapas conceptuales",
+      "Tablas comparativas",
+      "Texto normativo del alcance exigido",
+      "Preguntas de comprensión"
+    ],
+    "prioridad_de_profundizacion": "alta",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 6,
+    "materia": "Transparencia",
+    "palabras_visibles_aprox": 24241,
+    "tablas_html": 5,
+    "secciones_h2": [
+      "Desarrollo guiado",
+      "Mapas conceptuales",
+      "Tablas comparativas",
+      "Texto normativo",
+      "Preguntas de comprensión"
+    ],
+    "prioridad_de_profundizacion": "media",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 7,
+    "materia": "Protección de datos",
+    "palabras_visibles_aprox": 3286,
+    "tablas_html": 4,
+    "secciones_h2": [
+      "Desarrollo guiado",
+      "Tablas comparativas",
+      "Conceptos clave explicados",
+      "Mapas conceptuales",
+      "Practica el tema 7"
+    ],
+    "prioridad_de_profundizacion": "alta",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 8,
+    "materia": "Igualdad en Navarra",
+    "palabras_visibles_aprox": 15708,
+    "tablas_html": 5,
+    "secciones_h2": [
+      "1. Desarrollo didáctico",
+      "2. Mapas conceptuales",
+      "3. Tablas comparativas",
+      "4. Texto de la norma",
+      "5. Preguntas de recuperación activa"
+    ],
+    "prioridad_de_profundizacion": "media",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 9,
+    "materia": "Ordenanza municipal de igualdad",
+    "palabras_visibles_aprox": 21704,
+    "tablas_html": 1,
+    "secciones_h2": [
+      "Cómo estudiar este tema",
+      "Desarrollo por bloques",
+      "Mapas conceptuales",
+      "Tablas comparativas",
+      "Preguntas para consolidar",
+      "Consulta íntegra por artículo"
+    ],
+    "prioridad_de_profundizacion": "media",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 10,
+    "materia": "Subvenciones forales",
+    "palabras_visibles_aprox": 16245,
+    "tablas_html": 6,
+    "secciones_h2": [
+      "Cómo estudiar este tema",
+      "Desarrollo y resúmenes por bloques",
+      "Mapas conceptuales",
+      "Tablas comparativas",
+      "22 preguntas de recuperación activa",
+      "Texto normativo aportado"
+    ],
+    "prioridad_de_profundizacion": "media",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 11,
+    "materia": "Subvenciones estatales",
+    "palabras_visibles_aprox": 27397,
+    "tablas_html": 1,
+    "secciones_h2": [
+      "Cómo estudiar este tema",
+      "Desarrollo por bloques",
+      "Mapas conceptuales",
+      "Tablas comparativas",
+      "Texto normativo consultable",
+      "Comprueba lo aprendido"
+    ],
+    "prioridad_de_profundizacion": "alta",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 12,
+    "materia": "Contratos públicos de Navarra",
+    "palabras_visibles_aprox": 51140,
+    "tablas_html": 1,
+    "secciones_h2": [
+      "Cómo abordar el tema",
+      "Desarrollo didáctico por bloques",
+      "Mapas conceptuales",
+      "Tablas comparativas",
+      "Artículos de la fuente",
+      "Comprueba lo aprendido"
+    ],
+    "prioridad_de_profundizacion": "alta",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 13,
+    "materia": "Administración electrónica",
+    "palabras_visibles_aprox": 5307,
+    "tablas_html": 1,
+    "secciones_h2": [
+      "Desarrollo guiado",
+      "Mapas conceptuales",
+      "Tabla comparativa para el examen",
+      "Conceptos clave",
+      "Autoevaluación: 16 preguntas",
+      "Documento de estudio aportado"
+    ],
+    "prioridad_de_profundizacion": "alta",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 14,
+    "materia": "Interoperabilidad y seguridad",
+    "palabras_visibles_aprox": 14299,
+    "tablas_html": 1,
+    "secciones_h2": [
+      "Qué debes distinguir",
+      "Desarrollo guiado",
+      "Mapas conceptuales",
+      "Comparativas de examen",
+      "Conceptos clave explicados",
+      "Autoevaluación: 20 preguntas",
+      "Fuentes integradas y trazabilidad"
+    ],
+    "prioridad_de_profundizacion": "alta",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 15,
+    "materia": "Dirección y liderazgo",
+    "palabras_visibles_aprox": 3269,
+    "tablas_html": 8,
+    "secciones_h2": [
+      "Cómo estudiar este tema",
+      "Temario explicado, epígrafe a epígrafe",
+      "Mapas conceptuales",
+      "Tablas comparativas",
+      "Autoevaluación"
+    ],
+    "prioridad_de_profundizacion": "media",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 16,
+    "materia": "Simplificación de procedimientos",
+    "palabras_visibles_aprox": 2450,
+    "tablas_html": 1,
+    "secciones_h2": [
+      "Cómo estudiar este tema",
+      "Desarrollo guiado de los 13 epígrafes",
+      "Mapas conceptuales",
+      "Tablas comparativas",
+      "Glosario esencial",
+      "Autoevaluación · 20 preguntas"
+    ],
+    "prioridad_de_profundizacion": "media",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 17,
+    "materia": "Gestión de proyectos",
+    "palabras_visibles_aprox": 2291,
+    "tablas_html": 1,
+    "secciones_h2": [
+      "Cómo estudiar este tema",
+      "Desarrollo guiado de los 12 epígrafes",
+      "Mapas conceptuales",
+      "Tablas comparativas",
+      "Glosario esencial",
+      "Autoevaluación · 24 preguntas"
+    ],
+    "prioridad_de_profundizacion": "alta",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 18,
+    "materia": "Atención ciudadana",
+    "palabras_visibles_aprox": 3507,
+    "tablas_html": 1,
+    "secciones_h2": [
+      "Cómo estudiar este tema",
+      "Desarrollo guiado de los 8 bloques",
+      "Mapas conceptuales",
+      "Tablas comparativas",
+      "Documento original íntegro",
+      "Autoevaluación · 20 preguntas"
+    ],
+    "prioridad_de_profundizacion": "media",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  },
+  {
+    "tema": 19,
+    "materia": "IA en entidades locales",
+    "palabras_visibles_aprox": 67176,
+    "tablas_html": 1,
+    "secciones_h2": [
+      "Cómo estudiar este tema",
+      "Desarrollo por bloques",
+      "Mapas conceptuales",
+      "Tablas comparativas",
+      "Autoevaluación · 20 preguntas",
+      "Documento original incorporado"
+    ],
+    "prioridad_de_profundizacion": "alta",
+    "observacion": "No equivale a validación individual de cada epígrafe"
+  }
+]

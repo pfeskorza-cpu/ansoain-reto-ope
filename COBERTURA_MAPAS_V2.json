@@ -1,0 +1,97 @@
+[
+  {
+    "tema": 1,
+    "ramas": 4,
+    "fichas": 18
+  },
+  {
+    "tema": 2,
+    "ramas": 4,
+    "fichas": 12
+  },
+  {
+    "tema": 3,
+    "ramas": 5,
+    "fichas": 18
+  },
+  {
+    "tema": 4,
+    "ramas": 5,
+    "fichas": 20
+  },
+  {
+    "tema": 5,
+    "ramas": 4,
+    "fichas": 16
+  },
+  {
+    "tema": 6,
+    "ramas": 4,
+    "fichas": 17
+  },
+  {
+    "tema": 7,
+    "ramas": 1,
+    "fichas": 9
+  },
+  {
+    "tema": 8,
+    "ramas": 4,
+    "fichas": 16
+  },
+  {
+    "tema": 9,
+    "ramas": 2,
+    "fichas": 8
+  },
+  {
+    "tema": 10,
+    "ramas": 3,
+    "fichas": 16
+  },
+  {
+    "tema": 11,
+    "ramas": 3,
+    "fichas": 11
+  },
+  {
+    "tema": 12,
+    "ramas": 3,
+    "fichas": 9
+  },
+  {
+    "tema": 13,
+    "ramas": 2,
+    "fichas": 8
+  },
+  {
+    "tema": 14,
+    "ramas": 2,
+    "fichas": 10
+  },
+  {
+    "tema": 15,
+    "ramas": 3,
+    "fichas": 12
+  },
+  {
+    "tema": 16,
+    "ramas": 3,
+    "fichas": 13
+  },
+  {
+    "tema": 17,
+    "ramas": 3,
+    "fichas": 12
+  },
+  {
+    "tema": 18,
+    "ramas": 3,
+    "fichas": 12
+  },
+  {
+    "tema": 19,
+    "ramas": 3,
+    "fichas": 11
+  }
+]
