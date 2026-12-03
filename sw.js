@@ -1,6 +1,6 @@
 /* Atomic, versioned offline shell. Only this app's caches are removed. */
 'use strict';
-const CACHE='ansoain-ope-separados19-20261203';
+const CACHE='ansoain-ope-misiones19-20261203';
 const CORE=["./", "./index.html", "./styles.css", "./engine.js", "./app.js", "./data/content.js", "./tema02.html", "./tema03.html", "./data/fuente_tema_03.pdf", "./temario.html", "./curso.html", "./curso.css", "./curso.js", "./data/curso19.js", "./data/temario19.js", "./data/tema02.js", "./data/fuente_tema_01.pdf", "./data/fuente_tema_02.pdf", "./manifest.webmanifest", "./icons/icon-180.png", "./icons/icon-192.png", "./icons/icon-512.png"];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE))));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('ansoain-ope-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim();})()));
