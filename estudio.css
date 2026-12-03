@@ -3,3 +3,5 @@ body{background:#f5f4fb}.study-root{max-width:980px;margin:0 auto;padding:24px 1
 
 /* Contextual learning cards */
 .source-detail{margin:12px 0;padding:12px;border:1px solid #dcdff0;border-radius:12px;background:#f8f9ff}.source-detail summary{font-weight:750;cursor:pointer;line-height:1.5}.source-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.7;font-size:0.94rem;max-height:65vh;overflow:auto;padding:14px 0}.context-extract{line-height:1.65;border-left:3px solid #7054dc;padding:8px 12px;background:#f8f7ff;border-radius:4px}.key-card{min-width:0;overflow-wrap:anywhere}.key-card p{line-height:1.6}.tree-leaf{line-height:1.6;overflow-wrap:anywhere}@media(max-width:720px){.key-grid{display:grid;grid-template-columns:1fr!important}.study-panel{min-width:0}.source-text{font-size:0.92rem}}
+
+.study-deep-wrapper{max-width:1100px;margin:14px auto}.study-deep-link{display:block;background:#e4f7d8;border:2px solid #72b65c;border-radius:15px;padding:14px 18px;font-weight:750;color:#20522d;text-decoration:none;box-shadow:0 4px 0 #b8d5a9}.study-deep-link:focus-visible{outline:3px solid #5b42ad}

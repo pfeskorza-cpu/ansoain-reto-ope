@@ -1,0 +1,1 @@
+Tema 10: Ley Foral 11/2005 de Subvenciones. Fuente: TEMA 10 ley foral 11 2005.pdf (documento aportado). 8 bloques, 3 mapas, 6 tablas, 22 preguntas y texto de 49 artículos/variantes. No se ha certificado vigencia jurídica ni probado en dispositivos físicos. El desarrollo por artículos es texto de fuente, no explicación exhaustiva individual.

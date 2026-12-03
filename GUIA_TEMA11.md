@@ -1,0 +1,1 @@
+Tema 11: Ley 38/2003 General de Subvenciones. Fuente PDF aportado. 9 bloques, 3 mapas, 6 comparativas, 12 preguntas. El estudio se incorpora a estudio.html; las preguntas son de repaso de esta página, no sustituyen el banco general. Pendiente revisión de vigencia y prueba en móvil real.

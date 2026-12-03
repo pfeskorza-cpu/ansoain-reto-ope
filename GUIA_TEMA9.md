@@ -1,0 +1,1 @@
+Tema 9: Ordenanza de Igualdad entre mujeres y hombres de Ansoáin. Fuente: BON 134/2019 (PDF facilitado). 8 bloques, 2 mapas, 7 comparativas, 16 preguntas, 74 artículos. Comprobar vigencia normativa antes de uso oficial. No se modifica el progreso local.

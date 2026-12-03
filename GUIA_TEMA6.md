@@ -1,0 +1,1 @@
+Tema 6. Ley Foral 5/2018, Transparencia, acceso a la información pública y buen gobierno. 10 bloques, 4 mapas, 5 tablas, 20 preguntas y texto articulado extraído del PDF. Pendiente revisión doctrinal exhaustiva y contraste de vigencia. Mantiene claves de progreso anteriores. No modifica GitHub.

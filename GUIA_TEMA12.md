@@ -1,0 +1,1 @@
+Tema 12: Ley Foral 2/2018. Fuente: PDF aportado de 128 páginas. 9 bloques, 3 mapas, 7 comparativas, 10 preguntas. Artículos extraídos por página; los que continúan en otra página pueden estar incompletos. No se ha certificado alcance exacto de convocatoria ni vigencia normativa. No se han probado móviles físicos.

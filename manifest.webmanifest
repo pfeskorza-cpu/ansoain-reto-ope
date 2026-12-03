@@ -2,7 +2,7 @@
   "id": "./",
   "name": "ANSOÁIN · Reto OPE",
   "short_name": "Reto OPE",
-  "description": "Estudio gamificado de oposiciones: piloto parcial de Ley 39/2015, artículos 1 a 33.",
+  "description": "Estudio de 19 temas de oposición con mapas, tablas, preguntas y progreso local.",
   "lang": "es",
   "start_url": "./index.html",
   "scope": "./",
