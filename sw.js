@@ -1,7 +1,7 @@
 /* Atomic, versioned offline shell. Only this app's caches are removed. */
 'use strict';
-const CACHE='ansoain-ope-826d58955e';
-const CORE=["./", "./index.html", "./styles.css", "./engine.js", "./app.js", "./data/content.js", "./data/fuente_tema_01.pdf", "./manifest.webmanifest", "./icons/icon-180.png", "./icons/icon-192.png", "./icons/icon-512.png"];
+const CACHE='ansoain-ope-t02-20261203a';
+const CORE=["./", "./index.html", "./styles.css", "./engine.js", "./app.js", "./data/content.js", "./tema02.html", "./data/tema02.js", "./data/fuente_tema_01.pdf", "./manifest.webmanifest", "./icons/icon-180.png", "./icons/icon-192.png", "./icons/icon-512.png"];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE))));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('ansoain-ope-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim();})()));
 self.addEventListener('fetch',event=>{const url=new URL(event.request.url);if(event.request.method!=='GET'||url.origin!==self.location.origin)return;
