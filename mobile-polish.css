@@ -5,3 +5,7 @@
 @media(min-width:1101px){.shell{max-width:1000px}.bottomnav{max-width:1000px}.reading{max-width:78ch;margin-inline:auto}}
 @media(hover:none){.btn:hover,.option:hover,.topic:hover,.mode-card:hover{filter:none;transform:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* Clear study hub and mobile-first navigation */
+.access-hub{display:grid;gap:12px;margin:12px 0 24px}.hub-link{display:flex;align-items:center;gap:13px;text-decoration:none;color:#242345;background:#fff;border:2px solid #e8e8f3;border-bottom-width:5px;border-radius:20px;padding:17px 15px;min-height:84px;box-shadow:0 6px 20px rgba(32,32,70,.05)}.hub-link.hub-primary{background:#d7f68b;border-color:#a6d94d}.hub-link>span:nth-child(2){flex:1;min-width:0}.hub-link strong{display:block;font-size:17px;line-height:1.3}.hub-link small{display:block;font-size:12px;line-height:1.45;margin-top:4px;color:#53536b}.hub-emoji{font-size:27px}.hub-link>span:last-child{font-size:28px}.hub-link:focus-visible{outline:3px solid #6353d9;outline-offset:3px}@media(min-width:740px){.access-hub{grid-template-columns:1fr 1fr}.hub-link{min-height:108px}}
