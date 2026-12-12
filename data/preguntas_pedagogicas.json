@@ -1,0 +1,146 @@
+[
+  {
+    "id": "ped-001",
+    "topic": 1,
+    "concept": "Personas interesadas",
+    "prompt": "Una persona presenta una solicitud en nombre de otra. ¿Qué figura debes comprobar antes de dar por acreditada su actuación?",
+    "options": [
+      "La representación",
+      "La recusación",
+      "La avocación",
+      "La suplencia"
+    ],
+    "correct": 0,
+    "explanation": "La actuación en nombre de otra persona exige examinar la representación y, cuando corresponda, su acreditación.",
+    "reference": "Representación; tema 1, unidad 1, pág. 16",
+    "status": "editorial_draft_source_based"
+  },
+  {
+    "id": "ped-002",
+    "topic": 1,
+    "concept": "Derechos en la relación electrónica",
+    "prompt": "Una sociedad mercantil quiere tramitar una solicitud en papel. ¿Qué aspecto de la Ley 39/2015 debes verificar primero?",
+    "options": [
+      "Si está obligada a relacionarse electrónicamente",
+      "Si dispone de una firma manuscrita",
+      "Si el expediente ya está archivado",
+      "Si ha presentado una queja"
+    ],
+    "correct": 0,
+    "explanation": "El artículo 14 distingue el derecho de elección de ciertas personas físicas y la obligación de colectivos como las personas jurídicas.",
+    "reference": "Ley 39/2015, art. 14; tema 1, pág. 21",
+    "status": "editorial_draft_source_based"
+  },
+  {
+    "id": "ped-003",
+    "topic": 1,
+    "concept": "Sucesión de interesado",
+    "prompt": "Durante un procedimiento se transmite la relación jurídica que fundamentaba la condición de interesado. ¿Qué sucede, según el texto aportado?",
+    "options": [
+      "El derechohabiente sucede en esa condición",
+      "El expediente se archiva automáticamente",
+      "La Administración pierde la competencia",
+      "Se inicia siempre un procedimiento sancionador"
+    ],
+    "correct": 0,
+    "explanation": "La transmisión de la relación jurídica puede implicar sucesión en la condición de interesado.",
+    "reference": "Tema 1, unidad 1, pág. 16",
+    "status": "editorial_draft_source_based"
+  },
+  {
+    "id": "ped-004",
+    "topic": 2,
+    "concept": "Competencia",
+    "prompt": "Una unidad quiere trasladar permanentemente el ejercicio de competencias a otra dependiente. ¿Qué mecanismo debes distinguir de la delegación?",
+    "options": [
+      "Desconcentración",
+      "Recusación",
+      "Abstención",
+      "Caducidad"
+    ],
+    "correct": 0,
+    "explanation": "La desconcentración aparece ligada a órganos jerárquicamente dependientes y a las normas de atribución.",
+    "reference": "Ley 40/2015, art. 8; tema 2, pág. 18",
+    "status": "editorial_draft_source_based"
+  },
+  {
+    "id": "ped-005",
+    "topic": 2,
+    "concept": "Avocación",
+    "prompt": "Un órgano superior asume el conocimiento de un asunto de un órgano dependiente por razones técnicas. ¿Qué figura describe mejor el supuesto?",
+    "options": [
+      "Avocación",
+      "Delegación de firma",
+      "Suplencia",
+      "Encomienda de gestión"
+    ],
+    "correct": 0,
+    "explanation": "La avocación permite a órganos superiores asumir determinados asuntos cuando concurren circunstancias justificadas.",
+    "reference": "Ley 40/2015, art. 10; tema 2, pág. 19",
+    "status": "editorial_draft_source_based"
+  },
+  {
+    "id": "ped-006",
+    "topic": 2,
+    "concept": "Personalidad jurídica",
+    "prompt": "Según el material del tema 2, cada Administración Pública actúa para cumplir sus fines con...",
+    "options": [
+      "Personalidad jurídica única",
+      "Personalidad distinta para cada departamento",
+      "Personalidad exclusiva de los órganos colegiados",
+      "Personalidad compartida con cada empleado"
+    ],
+    "correct": 0,
+    "explanation": "La Ley 40/2015 recoge el principio de personalidad jurídica única de cada Administración Pública.",
+    "reference": "Ley 40/2015, art. 3.4; tema 2, pág. 16",
+    "status": "editorial_draft_source_based"
+  },
+  {
+    "id": "ped-007",
+    "topic": 3,
+    "concept": "Autonomía local",
+    "prompt": "¿Qué entidades menciona expresamente el extracto como titulares de autonomía para gestionar sus intereses respectivos?",
+    "options": [
+      "Provincia y, en su caso, isla",
+      "Solo las mancomunidades",
+      "Solo los distritos",
+      "Exclusivamente las comunidades autónomas"
+    ],
+    "correct": 0,
+    "explanation": "El extracto recoge la autonomía de la provincia y, en su caso, la isla.",
+    "reference": "Tema 3, unidad 1, pág. 11",
+    "status": "editorial_draft_source_based"
+  },
+  {
+    "id": "ped-008",
+    "topic": 3,
+    "concept": "Competencias distintas de las propias",
+    "prompt": "Un municipio quiere ejercer competencias diferentes de las propias y delegadas. ¿Qué dos riesgos se examinan en los informes previos mencionados?",
+    "options": [
+      "Duplicidades y sostenibilidad financiera",
+      "Idiomas y publicidad",
+      "Recusación y suplencia",
+      "Antigüedad y plantilla"
+    ],
+    "correct": 0,
+    "explanation": "El texto exige informes sobre inexistencia de duplicidades y sostenibilidad financiera.",
+    "reference": "Tema 3, unidad 1, pág. 13",
+    "status": "editorial_draft_source_based"
+  },
+  {
+    "id": "ped-009",
+    "topic": 3,
+    "concept": "Fusión municipal",
+    "prompt": "Dos municipios colindantes de una misma provincia valoran fusionarse. ¿Qué instrumento menciona el material?",
+    "options": [
+      "Convenio de fusión",
+      "Delegación de firma",
+      "Acuerdo de recusación",
+      "Encomienda individual"
+    ],
+    "correct": 0,
+    "explanation": "El texto contempla la fusión mediante convenio, sin perjuicio del procedimiento autonómico.",
+    "reference": "Tema 3, unidad 1, pág. 14",
+    "status": "editorial_draft_source_based"
+  }
+]

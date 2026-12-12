@@ -1,0 +1,9 @@
+{
+  "precache_count": 79,
+  "all_exist": true,
+  "excluded_original_sources": [
+    "PDF",
+    "DOCX"
+  ],
+  "cache_version": "ansoain-final-19-20261208-v2"
+}

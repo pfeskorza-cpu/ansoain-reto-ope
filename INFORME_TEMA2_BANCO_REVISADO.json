@@ -1,0 +1,14 @@
+{
+  "tema": 2,
+  "preguntas_previas": 54,
+  "nuevas": 12,
+  "total": 66,
+  "revisadas_en_detalle": 12,
+  "heredadas_pendientes_revision": 54,
+  "limitaciones": [
+    "Sin contraste completo de bases oficiales de convocatoria",
+    "No hay cotejo jurídico independiente de las 54 heredadas",
+    "No se garantiza cobertura artículo por artículo del programa",
+    "No se han realizado pruebas en móvil real"
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "1": {
+    "heading": "Procedimiento administrativo común",
+    "summary": [
+      "La Ley 39/2015 regula cómo se relacionan las personas con las Administraciones y cómo se tramitan y resuelven los procedimientos.",
+      "Distingue quién puede ser interesado, cómo se acredita la representación y qué derechos se ejercen durante la tramitación.",
+      "El procedimiento conecta iniciación, ordenación, instrucción y terminación; los plazos, notificaciones y recursos condicionan la validez de cada actuación."
+    ],
+    "map": [
+      "Sujetos y capacidad → interesados → representación",
+      "Relación electrónica → registros → documentos y notificaciones",
+      "Procedimiento → iniciación → instrucción → terminación",
+      "Revisión → recursos administrativos"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "2": {
+    "heading": "Organización y funcionamiento del sector público",
+    "summary": [
+      "La Ley 40/2015 se centra en el régimen jurídico y la organización del sector público, no en la secuencia completa de los procedimientos de la ciudadanía.",
+      "La competencia es atribuida a un órgano; delegación, avocación, encomienda, delegación de firma y suplencia son técnicas distintas y no deben confundirse.",
+      "También regula principios de actuación, órganos colegiados, responsabilidad y relaciones entre Administraciones."
+    ],
+    "map": [
+      "Sector público → principios de actuación",
+      "Órganos → competencia → técnicas de ejercicio",
+      "Funcionamiento → órganos colegiados → abstención y recusación",
+      "Relaciones administrativas → cooperación y coordinación"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "3": {
+    "heading": "Bases del régimen local",
+    "summary": [
+      "La Ley 7/1985 define las entidades locales y los elementos básicos de la autonomía municipal.",
+      "Para estudiar el municipio, separa territorio, población, organización y competencias.",
+      "Distingue las funciones de alcaldía, pleno y otros órganos, así como servicios obligatorios y formas de cooperación."
+    ],
+    "map": [
+      "Entidades locales → municipio y provincia",
+      "Municipio → territorio + población + organización",
+      "Órganos municipales → alcaldía / pleno / otros",
+      "Competencias → servicios y cooperación"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "4": {
+    "heading": "Administración local de Navarra",
+    "summary": [
+      "La Ley Foral 6/1990 desarrolla el régimen de las entidades locales navarras dentro del marco competencial de la Comunidad Foral.",
+      "Conviene diferenciar los tipos de entidades, sus órganos y el régimen de funcionamiento y relaciones.",
+      "Relaciona cada institución con la potestad o función que efectivamente le atribuye la norma."
+    ],
+    "map": [
+      "Entidades locales de Navarra → clases",
+      "Organización → órganos y funcionamiento",
+      "Potestades y competencias → ejercicio",
+      "Relaciones y control → garantías"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "5": {
+    "heading": "Haciendas locales de Navarra",
+    "summary": [
+      "La Ley Foral 2/1995 establece el marco de los recursos económicos locales; el examen exige solo las partes señaladas en la convocatoria.",
+      "Distingue recursos, tributos e impuestos municipales, evitando tratar tasas, contribuciones especiales e impuestos como equivalentes.",
+      "En cada figura tributaria identifica hecho imponible, sujeto, base y reglas de gestión cuando figuren en el alcance exigido."
+    ],
+    "map": [
+      "Hacienda local → recursos",
+      "Tributos → impuestos / tasas / contribuciones especiales",
+      "Impuestos municipales → elementos del tributo",
+      "Gestión → liquidación y recaudación"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "6": {
+    "heading": "Transparencia y buen gobierno",
+    "summary": [
+      "La Ley Foral 5/2018 articula publicidad activa, acceso a información pública y obligaciones de buen gobierno.",
+      "No confundas información publicada de oficio con información facilitada tras una solicitud.",
+      "El derecho de acceso se estudia junto a sus límites, protección de datos, procedimiento y garantías."
+    ],
+    "map": [
+      "Transparencia → publicidad activa",
+      "Acceso a información → solicitud → respuesta",
+      "Límites y protección de derechos",
+      "Buen gobierno → obligaciones y control"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "8": {
+    "heading": "Igualdad entre mujeres y hombres",
+    "summary": [
+      "La Ley Foral 17/2019 establece un marco para incorporar la igualdad en las políticas públicas navarras.",
+      "Distingue principios, organización institucional y herramientas de planificación y evaluación.",
+      "Estudia la transversalidad de género como criterio que afecta a distintas actuaciones, no como una medida aislada."
+    ],
+    "map": [
+      "Igualdad → principios y objetivos",
+      "Instituciones → responsabilidades",
+      "Políticas públicas → planificación → ejecución",
+      "Evaluación → seguimiento de resultados"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "9": {
+    "heading": "Ordenanza de igualdad de Ansoáin",
+    "summary": [
+      "La ordenanza concreta en el ámbito municipal los compromisos de igualdad entre mujeres y hombres.",
+      "Relaciona las obligaciones municipales con sus instrumentos de planificación, coordinación y seguimiento.",
+      "Diferencia lo que establece la ordenanza local de las disposiciones generales de la legislación foral."
+    ],
+    "map": [
+      "Marco municipal → objetivos",
+      "Ayuntamiento → órganos y responsabilidades",
+      "Instrumentos → actuaciones y coordinación",
+      "Seguimiento → evaluación"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "10": {
+    "heading": "Subvenciones de Navarra",
+    "summary": [
+      "La Ley Foral 11/2005 regula el marco de las subvenciones en el ámbito foral.",
+      "Separa concesión, gestión, justificación, comprobación y reintegro; son momentos distintos.",
+      "Identifica los derechos y obligaciones de beneficiarios y órganos concedentes y diferencia las modalidades de concesión."
+    ],
+    "map": [
+      "Subvención → requisitos y beneficiarios",
+      "Concesión → procedimiento",
+      "Ejecución → justificación → comprobación",
+      "Incumplimiento → reintegro y control"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "11": {
+    "heading": "Ley general de subvenciones",
+    "summary": [
+      "La Ley 38/2003 ofrece el marco general de subvenciones y debe estudiarse en relación con la normativa foral aplicable.",
+      "Distingue beneficiario, entidad colaboradora y Administración concedente.",
+      "El itinerario típico va desde la concesión hasta la justificación, control y eventual reintegro."
+    ],
+    "map": [
+      "Ámbito y principios",
+      "Sujetos → concedente / beneficiario / colaborador",
+      "Concesión → ejecución → justificación",
+      "Control → reintegro → infracciones"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "12": {
+    "heading": "Contratos públicos de Navarra",
+    "summary": [
+      "La Ley Foral 2/2018 regula la contratación pública de Navarra; la convocatoria delimita expresamente los apartados exigidos.",
+      "Distingue los principios de contratación, las reglas de preparación y los procedimientos de adjudicación comprendidos en el programa.",
+      "Para cada procedimiento, identifica quién interviene, cómo se tramita y qué garantías exige, sin memorizar partes fuera del alcance."
+    ],
+    "map": [
+      "Principios y objeto",
+      "Sujetos y preparación del contrato",
+      "Procedimientos de adjudicación",
+      "Garantías y fases posteriores"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "13": {
+    "heading": "Administración electrónica",
+    "summary": [
+      "La administración electrónica comprende identificación, firma, registros, sedes y gestión de documentos y expedientes.",
+      "Identificación y firma no son lo mismo: una acredita quién actúa; la otra vincula la actuación o voluntad cuando procede.",
+      "Relaciona sede electrónica, registro, expediente y notificación con el momento del procedimiento en que intervienen."
+    ],
+    "map": [
+      "Acceso → sede electrónica",
+      "Identificación ≠ firma",
+      "Registro → documentos → expediente",
+      "Tramitación → notificaciones electrónicas"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "14": {
+    "heading": "Interoperabilidad y seguridad",
+    "summary": [
+      "El Esquema Nacional de Interoperabilidad busca facilitar el intercambio y uso coherente de información entre sistemas administrativos.",
+      "La interoperabilidad tiene dimensiones organizativa, semántica y técnica; conviene distinguirlas en ejemplos concretos.",
+      "El programa también exige el Esquema Nacional de Seguridad, cuya fuente no está completa en los materiales aportados; esta síntesis NO cubre ese apartado."
+    ],
+    "map": [
+      "Interoperabilidad → organización / significado / tecnología",
+      "Documentos y datos → intercambio y reutilización",
+      "Normas técnicas → aplicación",
+      "ENS → PENDIENTE de contenido completo"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "15": {
+    "heading": "Dirección y liderazgo",
+    "summary": [
+      "La dirección combina fijación de objetivos, organización del trabajo, seguimiento y toma de decisiones.",
+      "El liderazgo influye en la motivación y coordinación, pero no se reduce a autoridad formal.",
+      "Diferencia delegación, coordinación transversal, trabajo en equipo y gestión de resistencias al cambio."
+    ],
+    "map": [
+      "Dirección → objetivos → decisiones",
+      "Liderazgo → estilos y comunicación",
+      "Equipos → roles y coordinación",
+      "Cambio → resistencias → acompañamiento"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "16": {
+    "heading": "Simplificación de procedimientos",
+    "summary": [
+      "Analizar un procedimiento exige identificar su finalidad, responsables, entradas, actividades, decisiones y resultados.",
+      "La simplificación busca reducir cargas y pasos innecesarios sin eliminar garantías ni controles necesarios.",
+      "Un mapa de procesos sirve para detectar cuellos de botella antes de rediseñar o automatizar."
+    ],
+    "map": [
+      "Inventario → identificar procedimientos",
+      "Mapa → entradas → actividades → decisiones → salidas",
+      "Análisis → cargas y duplicidades",
+      "Rediseño → simplificación → automatización → seguimiento"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "17": {
+    "heading": "Planificación y gestión de proyectos",
+    "summary": [
+      "Un proyecto tiene objetivos, alcance, recursos, responsables y un horizonte temporal definido.",
+      "La planificación traduce el objetivo en actividades, hitos y dependencias; el seguimiento compara lo previsto con lo ejecutado.",
+      "Gestionar riesgos implica identificarlos, valorar su impacto y preparar respuestas, no solo registrar incidencias."
+    ],
+    "map": [
+      "Objetivos → alcance → entregables",
+      "Plan → tareas → cronograma → recursos",
+      "Riesgos → identificación → respuesta",
+      "Seguimiento → desviaciones → cierre"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "18": {
+    "heading": "Atención ciudadana e innovación",
+    "summary": [
+      "La atención ciudadana debe facilitar el acceso a la información y a los trámites, con claridad y orientación al servicio.",
+      "Las oficinas integrales y la ventanilla única buscan reducir desplazamientos y duplicidades desde la perspectiva de la ciudadanía.",
+      "Las cartas de servicios ayudan a concretar compromisos y medir la calidad de la atención."
+    ],
+    "map": [
+      "Ciudadanía → necesidades y canales",
+      "Atención → oficinas integrales / ventanilla única",
+      "Simplificación → menos cargas",
+      "Cartas de servicios → compromisos → indicadores"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  },
+  "19": {
+    "heading": "Uso de IA en entidades locales",
+    "summary": [
+      "La guía de la FEMP aborda la incorporación de inteligencia artificial en entidades locales y sus implicaciones organizativas.",
+      "Distingue casos de uso, riesgos y condiciones de gobernanza antes de adoptar una herramienta.",
+      "Para cada aplicación práctica, examina finalidad, datos utilizados, supervisión humana, transparencia y evaluación; ajusta el estudio a los capítulos exigidos."
+    ],
+    "map": [
+      "Necesidad pública → caso de uso",
+      "Datos y sistema → evaluación de riesgos",
+      "Gobernanza → responsabilidades y supervisión",
+      "Implantación → seguimiento y mejora"
+    ],
+    "status": "guia_sintetica_pendiente_revision"
+  }
+}

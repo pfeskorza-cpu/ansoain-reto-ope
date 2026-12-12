@@ -1,0 +1,78 @@
+{
+  "alcance": "Bancos avanzados temas 7-19; mantiene temas 1-6",
+  "total_preguntas_nuevas": 104,
+  "por_tema": [
+    {
+      "tema": 7,
+      "preguntas": 8,
+      "ids_unicos": 8
+    },
+    {
+      "tema": 8,
+      "preguntas": 8,
+      "ids_unicos": 8
+    },
+    {
+      "tema": 9,
+      "preguntas": 8,
+      "ids_unicos": 8
+    },
+    {
+      "tema": 10,
+      "preguntas": 8,
+      "ids_unicos": 8
+    },
+    {
+      "tema": 11,
+      "preguntas": 8,
+      "ids_unicos": 8
+    },
+    {
+      "tema": 12,
+      "preguntas": 8,
+      "ids_unicos": 8
+    },
+    {
+      "tema": 13,
+      "preguntas": 8,
+      "ids_unicos": 8
+    },
+    {
+      "tema": 14,
+      "preguntas": 8,
+      "ids_unicos": 8
+    },
+    {
+      "tema": 15,
+      "preguntas": 8,
+      "ids_unicos": 8
+    },
+    {
+      "tema": 16,
+      "preguntas": 8,
+      "ids_unicos": 8
+    },
+    {
+      "tema": 17,
+      "preguntas": 8,
+      "ids_unicos": 8
+    },
+    {
+      "tema": 18,
+      "preguntas": 8,
+      "ids_unicos": 8
+    },
+    {
+      "tema": 19,
+      "preguntas": 8,
+      "ids_unicos": 8
+    }
+  ],
+  "validacion": "Revisión de estructura y consistencia; NO verificación jurídica exhaustiva ni pruebas en móviles reales",
+  "limitaciones": [
+    "8 preguntas independientes por tema: cobertura inicial, no exhaustiva",
+    "Explicación de respuesta correcta, sin justificación individual de cada distractor",
+    "Preguntas basadas en manuales existentes; referencias temáticas, no todas artículo y apartado",
+    "No se ha verificado el formato de bases oficiales de OPE"
+  ]
+}
