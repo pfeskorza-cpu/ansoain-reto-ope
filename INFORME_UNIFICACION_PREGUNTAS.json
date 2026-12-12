@@ -1,0 +1,30 @@
+{
+  "questions": 449,
+  "by_theme": {
+    "1": 82,
+    "2": 66,
+    "3": 44,
+    "4": 25,
+    "5": 35,
+    "6": 29,
+    "7": 13,
+    "8": 13,
+    "9": 13,
+    "10": 13,
+    "11": 13,
+    "12": 13,
+    "13": 13,
+    "14": 13,
+    "15": 12,
+    "16": 13,
+    "17": 13,
+    "18": 13,
+    "19": 13
+  },
+  "omitted": [],
+  "notes": [
+    "Los archivos originales de cuestionarios se conservan.",
+    "La nueva pantalla usa claves de progreso independientes; los resultados históricos siguen en el almacenamiento anterior.",
+    "La unificación no equivale a validación jurídica ni elimina duplicados semánticos."
+  ]
+}
