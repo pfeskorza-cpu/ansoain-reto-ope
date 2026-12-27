@@ -1,9 +1,33 @@
-
-/* Navegacion global unificada */
-body{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))!important}
-#ansoain-global-nav{position:fixed;z-index:2147483000;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;background:#fff;color:#262049;border-top:1px solid #e4e3ef;box-shadow:0 -4px 20px rgba(32,27,73,.07);padding:7px max(8px,env(safe-area-inset-right,0px)) calc(7px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px));font-family:system-ui,-apple-system,Segoe UI,sans-serif;box-sizing:border-box}
-#ansoain-global-nav a{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:7px 2px;color:#53536c;text-decoration:none!important;border-radius:12px;font-size:clamp(10px,2.4vw,12px);font-weight:600;line-height:1.2;box-sizing:border-box}
-#ansoain-global-nav a[aria-current=page]{color:#4c37b5;background:#eeeaff}
-#ansoain-global-nav svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-#ansoain-global-nav a:focus-visible{outline:3px solid #7765d6;outline-offset:1px}
-@media(min-width:900px){#ansoain-global-nav{left:50%;right:auto;transform:translateX(-50%);width:min(720px,100%);border:1px solid #e4e3ef;border-radius:18px 18px 0 0}}
+/* ANSOAIN navigation v2026-12-27: isolated from generic nav and nav a rules */
+html body {padding-bottom:calc(92px + env(safe-area-inset-bottom, 0px)) !important;}
+html body #ansoain-global-nav {
+ all: initial !important;
+ position:fixed !important; top:auto !important; bottom:0 !important;
+ left:0 !important;right:0 !important;
+ width:100% !important;height:74px !important;min-height:74px !important;max-height:74px !important;
+ box-sizing:border-box !important; z-index:2147483000 !important;
+ display:grid !important;grid-template-columns:repeat(5,minmax(0,1fr)) !important;
+ grid-template-rows:1fr !important; align-items:center !important;
+ gap:0 !important;margin:0 !important;overflow:hidden !important;
+ padding:5px max(6px,env(safe-area-inset-right,0px)) calc(5px + env(safe-area-inset-bottom,0px)) max(6px,env(safe-area-inset-left,0px)) !important;
+ background:#fff !important;border:0 !important;border-top:1px solid #e4e3ef !important;
+ border-radius:0 !important; box-shadow:0 -4px 20px rgba(32,27,73,.09) !important;
+ font-family:system-ui,-apple-system,Segoe UI,sans-serif !important;
+ transform:none !important;
+}
+html body #ansoain-global-nav > a {
+ all:unset !important; box-sizing:border-box !important; min-width:0 !important;
+ height:60px !important;max-height:60px !important; width:100% !important;
+ display:flex !important;flex-direction:column !important;align-items:center !important;
+ justify-content:center !important; gap:4px !important; padding:4px 2px !important;
+ margin:0 !important;border:0 !important;border-radius:12px !important;
+ background:transparent !important; color:#53536c !important;
+ text-decoration:none !important; font:600 11px/1.2 system-ui,sans-serif !important;
+ white-space:nowrap !important;cursor:pointer !important;
+}
+html body #ansoain-global-nav > a[aria-current="page"] {color:#4c37b5 !important;background:#eeeaff !important;}
+html body #ansoain-global-nav > a > svg {display:block !important; width:20px !important;height:20px !important;min-width:20px !important;max-height:20px !important;fill:none !important;stroke:currentColor !important;stroke-width:1.8 !important;stroke-linecap:round !important;stroke-linejoin:round !important;flex:none !important;}
+html body #ansoain-global-nav > a > span {display:block !important;font:inherit !important;line-height:1.2 !important;}
+html body #ansoain-global-nav > a:focus-visible {outline:3px solid #7765d6 !important;outline-offset:-3px !important;}
+@media (min-width:900px){html body #ansoain-global-nav{left:50% !important;right:auto !important;transform:translateX(-50%) !important;width:min(720px,100%) !important;border:1px solid #e4e3ef !important;border-bottom:0 !important;border-radius:16px 16px 0 0 !important;}}
+@media(max-width:390px){html body #ansoain-global-nav > a{font-size:10px !important;}}
